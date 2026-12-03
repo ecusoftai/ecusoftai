@@ -19,13 +19,27 @@ MCP (Model Context Protocol) lets compatible AI clients discover and use the too
 
 **[▶ Watch the ECU SOFT MCP video on Facebook](https://www.facebook.com/share/v/1VPRzYk7hF/)**
 
-## What we build
+### Try your first MCP request
 
-| Product | What it does |
-| --- | --- |
-| [ECU SOFT Cloud](https://www.ecusoftai.com/cloud.html) | Live platform for authorized tools, projects, credentials, integrations and usage. |
-| [Watcher](https://www.ecusoftai.com/watcher.html) | Local-first AI workspace in development. It brings supported AI providers, authorized tools and your workspace together. |
-| [Automotive engineering software](https://www.ecusoftai.com/software.html) | Specialized ECU and firmware engineering applications. |
+After connecting your client with the [MCP guide](https://www.ecusoftai.com/guide.html), paste this prompt:
+
+```text
+Use the ECU SOFT Cloud MCP catalog to list the tool categories available to my project.
+Show the category names only. Do not execute any operation or upload any files.
+```
+
+**Illustrative response:** “Available categories: ECU Tuning & Firmware.” Your catalog may differ depending on your project and access. This check reads the catalog only; it does not run an engineering tool.
+
+If the catalog is unavailable, check your client connection and project permissions before trying again.
+
+## Official projects
+
+| Project | Status | Start here |
+| --- | --- | --- |
+| ECU SOFT Cloud | Live | [Open Cloud](https://ecusoftai.com/) · [Platform overview](https://www.ecusoftai.com/cloud.html) |
+| ECU SOFT MCP | Available to authorized accounts | [Tools and documentation](https://github.com/infoecusoft-create/ECU-SOFT-AGENT-PLUGINS) · [Connection guide](https://www.ecusoftai.com/guide.html) |
+| Watcher | In development | [Product preview](https://www.ecusoftai.com/watcher.html) · [GitHub repository](https://github.com/infoecusoft-create/Watcher) |
+| Automotive engineering software | Portfolio | [Explore the software](https://www.ecusoftai.com/software.html) |
 
 ### Watcher development preview
 
@@ -38,3 +52,7 @@ _Watcher is in development. The image is a product preview, not a release announ
 Founded in Giza, Egypt, in 2025 by Eng. Ahmed El-Sakhawy and Dr. Sayed Mostafa. ECU SOFT develops AI systems, cloud tools and automotive engineering software, with an emphasis on documented integrations and user control.
 
 [Company information](https://www.ecusoftai.com/company.html) · [Contact ECU SOFT](https://www.ecusoftai.com/contact.html)
+
+## Technical support
+
+[Contact technical support](https://www.ecusoftai.com/contact.html) for setup or integration help. Include your client name, the step that failed and any error text with credentials, identifiers and customer data removed.
