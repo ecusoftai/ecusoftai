@@ -32,6 +32,28 @@ Show the category names only. Do not execute any operation or upload any files.
 
 If the catalog is unavailable, check your client connection and project permissions before trying again.
 
+### Tested example: Subnet inspection
+
+After connecting ECU SOFT Cloud MCP, ask your client to run **Network Tools → Network Diagnostics → Subnet inspection**. This read-only calculation uses an address reserved for documentation ([RFC 5737](https://www.rfc-editor.org/info/rfc5737/)); it does not probe a network or need a file.
+
+```text
+Use ECU SOFT Cloud MCP to run Subnet inspection for 192.0.2.0/28.
+Return the netmask, broadcast address, usable range and count.
+Do not run any other operation.
+```
+
+**Result from an actual ECU SOFT Cloud MCP run** (selected fields):
+
+| Field | Result |
+| --- | --- |
+| Netmask | `255.255.255.240` |
+| Broadcast address | `192.0.2.15` |
+| Usable address range | `192.0.2.1` to `192.0.2.14` |
+| Usable addresses | `14` |
+| Write performed | `false` |
+
+Running the calculation requires access to the tool and may use Cloud credits.
+
 ## Official projects
 
 | Project | Status | Start here |
