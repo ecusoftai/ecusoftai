@@ -17,6 +17,8 @@ MCP (Model Context Protocol) lets compatible AI clients discover and use the too
 
 [Explore the ECU SOFT MCP distribution and documentation hub](https://github.com/infoecusoft-create/ECU-SOFT-AGENT-PLUGINS) · [See what Cloud offers](https://www.ecusoftai.com/cloud.html)
 
+**[▶ Watch the ECU SOFT MCP video on Facebook](https://www.facebook.com/share/v/1VPRzYk7hF/)**
+
 ## What we build
 
 | Product | What it does |
