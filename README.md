@@ -5,6 +5,8 @@
   <p><a href="https://www.ecusoftai.com/">Official website</a> · <a href="https://www.ecusoftai.com/guide.html">MCP connection guide</a> · <a href="https://ecusoftai.com/">Open ECU SOFT Cloud</a> · <a href="https://www.ecusoftai.com/ar/">العربية</a></p>
 </div>
 
+[![M8ven Score](https://m8ven.ai/badge/mcp/ecusoftai-ecusoftai-fzku6j?v=65c849893ba7cf3a67507e10056b2abe)](https://m8ven.ai/mcp/ecusoftai-ecusoftai-fzku6j?s=readme)
+
 ## ECU SOFT MCP
 
 **Connect a compatible AI client to authorized engineering tools in ECU SOFT Cloud.**
